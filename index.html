@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>穿戴音频日报</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #ffffff; --text: #1a1d21; --muted: #6b7280;
+    --border: #e5e7eb; --accent: #4f46e5; --accent-weak: #eef2ff;
+    --launch: #16a34a; --launch-weak: #f0fdf4; --chip: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101214; --card: #1a1d21; --text: #e6e8ea; --muted: #9aa1a9;
+      --border: #2a2f36; --accent: #818cf8; --accent-weak: #23263a;
+      --launch: #4ade80; --launch-weak: #14251a; --chip: #23272e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 48px; }
+  header { padding: 28px 0 12px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
+  .sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .updated { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+
+  .toolbar {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    padding: 12px 0; position: sticky; top: 0; z-index: 5;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px); border-bottom: 1px solid var(--border);
+  }
+  .tabs { display: flex; gap: 6px; }
+  .tabs button {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 6px 14px; border-radius: 999px; font-size: 14px; cursor: pointer;
+  }
+  .tabs button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tabs button .n { opacity: .65; font-size: 12px; margin-left: 3px; }
+  .launch-toggle {
+    display: inline-flex; align-items: center; gap: 5px; font-size: 13px;
+    color: var(--muted); cursor: pointer; user-select: none;
+  }
+  #search {
+    flex: 1; min-width: 160px; max-width: 260px; margin-left: auto;
+    padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px;
+    background: var(--card); color: var(--text); font-size: 13px; outline: none;
+  }
+  #search:focus { border-color: var(--accent); }
+
+  .date-head {
+    position: sticky; top: 55px; z-index: 4; margin: 18px 0 10px;
+    font-size: 14px; font-weight: 600; color: var(--muted);
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 13px 16px; margin-bottom: 10px;
+  }
+  .card:hover { border-color: var(--accent); }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .badge {
+    font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--chip);
+    color: var(--muted); white-space: nowrap;
+  }
+  .badge.launch { background: var(--launch-weak); color: var(--launch); font-weight: 600; }
+  .badge.cat { background: var(--accent-weak); color: var(--accent); }
+  .title { display: block; color: var(--text); text-decoration: none; font-size: 15.5px; font-weight: 600; }
+  .title:hover { color: var(--accent); }
+  .summary { margin: 5px 0 6px; font-size: 13px; color: var(--muted); display: -webkit-box;
+    -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .status { text-align: center; color: var(--muted); padding: 60px 0; font-size: 14px; }
+  footer { margin-top: 32px; font-size: 12px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎧 穿戴音频日报</h1>
+    <p class="sub">穿戴设备 · 音频设备 — 每日新品、价格与发售地区</p>
+    <p class="updated">最后更新：<span id="updated">—</span></p>
+  </header>
+
+  <div class="toolbar">
+    <div class="tabs" id="tabs">
+      <button data-cat="all" class="active">全部<span class="n" id="n-all"></span></button>
+      <button data-cat="wearable">穿戴<span class="n" id="n-wearable"></span></button>
+      <button data-cat="audio">音频<span class="n" id="n-audio"></span></button>
+    </div>
+    <label class="launch-toggle"><input type="checkbox" id="launchOnly"> 仅看新品</label>
+    <input type="search" id="search" placeholder="搜索品牌 / 产品 / 地区…">
+  </div>
+
+  <main id="list"><div class="status">加载中…</div></main>
+
+  <footer>
+    数据来自公开科技媒体 RSS 源 · GitHub Actions 每天北京时间 09:00 自动抓取更新<br>
+    新闻源与关键词可在 scripts/fetch_news.mjs 中配置
+  </footer>
+</div>
+
+<!-- file:// 直接打开时的数据兜底（由抓取脚本生成） -->
+<script src="./data/news.js"></script>
+<script>
+  const state = { cat: 'all', launchOnly: false, q: '' };
+  let DATA = null;
+
+  async function load() {
+    try {
+      const res = await fetch('./data/news.json');
+      if (!res.ok) throw new Error(res.status);
+      DATA = await res.json();
+    } catch {
+      DATA = window.NEWS_DATA || null; // file:// 场景走这里
+    }
+    if (DATA && DATA.updated) {
+      document.getElementById('updated').textContent = new Date(DATA.updated).toLocaleString(
+        'zh-CN', { timeZone: 'Asia/Shanghai', hour12: false }
+      );
+    }
+    render();
+  }
+
+  function dateLabel(ds) {
+    const [y, m, d] = ds.split('-').map(Number);
+    const dt = new Date(y, m - 1, d);
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const diff = Math.round((today - dt) / 86400000);
+    if (diff === 0) return '今天';
+    if (diff === 1) return '昨天';
+    const wd = '日一二三四五六'[dt.getDay()];
+    const year = dt.getFullYear() === today.getFullYear() ? '' : y + '年';
+    return `${year}${m}月${d}日 周${wd}`;
+  }
+
+  function badge(text, cls) {
+    const el = document.createElement('span');
+    el.className = 'badge' + (cls ? ' ' + cls : '');
+    el.textContent = text;
+    return el;
+  }
+
+  function render() {
+    const list = document.getElementById('list');
+    list.textContent = '';
+    if (!DATA || !Array.isArray(DATA.items)) {
+      const s = document.createElement('div');
+      s.className = 'status';
+      s.textContent = '暂无数据：请先运行 node scripts/fetch_news.mjs 抓取新闻';
+      list.appendChild(s);
+      return;
+    }
+
+    const q = state.q.trim().toLowerCase();
+    // 先按「仅看新品 + 搜索」过滤，得到当前基准集
+    const base = DATA.items.filter((it) => {
+      if (state.launchOnly && !it.is_launch) return false;
+      if (q) {
+        const hay = (it.title + ' ' + (it.summary || '') + ' ' + (it.regions || []).join(' ') +
+          ' ' + it.source + ' ' + (it.price || '')).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    // 栏目标签计数
+    document.getElementById('n-all').textContent = base.length;
+    document.getElementById('n-wearable').textContent =
+      base.filter((it) => it.categories.includes('wearable')).length;
+    document.getElementById('n-audio').textContent =
+      base.filter((it) => it.categories.includes('audio')).length;
+
+    // 再按栏目过滤
+    const visible = base.filter(
+      (it) => state.cat === 'all' || it.categories.includes(state.cat)
+    );
+
+    if (visible.length === 0) {
+      const s = document.createElement('div');
+      s.className = 'status';
+      s.textContent = '没有符合条件的新闻';
+      list.appendChild(s);
+      return;
+    }
+
+    // 按日期分组渲染
+    let lastDate = null, group = null;
+    for (const it of visible) {
+      if (it.date !== lastDate) {
+        lastDate = it.date;
+        const h = document.createElement('div');
+        h.className = 'date-head';
+        h.textContent = dateLabel(it.date);
+        list.appendChild(h);
+        group = null;
+      }
+      const card = document.createElement('article');
+      card.className = 'card';
+
+      const badges = document.createElement('div');
+      badges.className = 'badges';
+      if (it.is_launch) badges.appendChild(badge('🆕 新品', 'launch'));
+      if (it.price) badges.appendChild(badge('💰 ' + it.price));
+      if (it.regions && it.regions.length) badges.appendChild(badge('📍 ' + it.regions.join(' / ')));
+      for (const c of it.categories) {
+        badges.appendChild(badge(c === 'wearable' ? '穿戴' : '音频', 'cat'));
+      }
+      card.appendChild(badges);
+
+      const a = document.createElement('a');
+      a.className = 'title';
+      a.href = it.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = it.title;
+      card.appendChild(a);
+
+      if (it.summary) {
+        const p = document.createElement('p');
+        p.className = 'summary';
+        p.textContent = it.summary;
+        card.appendChild(p);
+      }
+
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      let time = '';
+      try {
+        time = new Date(it.published).toLocaleTimeString('zh-CN',
+          { timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', hour12: false });
+      } catch {}
+      meta.textContent = it.source + (time ? ' · ' + time : '');
+      card.appendChild(meta);
+
+      list.appendChild(card);
+    }
+  }
+
+  document.getElementById('tabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    state.cat = btn.dataset.cat;
+    for (const b of document.querySelectorAll('#tabs button')) {
+      b.classList.toggle('active', b === btn);
+    }
+    render();
+  });
+  document.getElementById('launchOnly').addEventListener('change', (e) => {
+    state.launchOnly = e.target.checked;
+    render();
+  });
+  document.getElementById('search').addEventListener('input', (e) => {
+    state.q = e.target.value;
+    render();
+  });
+
+  load();
+</script>
+</body>
+</html>
