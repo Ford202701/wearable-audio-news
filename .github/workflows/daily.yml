@@ -4,6 +4,8 @@ on:
   schedule:
     # UTC 01:00 = 北京时间 09:00，每天自动抓取（GitHub 定时可能有几分钟延迟）
     - cron: '0 1 * * *'
+  push:
+    branches: [main] # 每次推代码也会自动重新部署
   workflow_dispatch: # 允许在 Actions 页面手动触发
 
 permissions:
