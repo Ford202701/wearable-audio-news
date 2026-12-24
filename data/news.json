@@ -1,7 +1,353 @@
 {
-  "updated": "2026-12-23T09:55:50.388Z",
-  "total": 38,
+  "updated": "2026-12-24T01:56:12.377Z",
+  "total": 61,
   "items": [
+    {
+      "id": "cccb6d3a809b",
+      "title": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池",
+      "url": "https://www.ithome.com/1/046/639.htm",
+      "source": "IT之家",
+      "date": "2026-12-24",
+      "published": "2026-12-24T00:49:38.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "631.11元",
+      "regions": [],
+      "summary": "IT之家 12 月 24 日消息，科技媒体 Android Headline 昨日（12 月 23 日）发布博文，报道称 三星 Galaxy Fit4 健身手环偷跑 ，售价为 159.99 阿塞拜疆马纳特（IT之家注：当前汇率约为 631.11 元人民币）。 阿塞拜疆零售商 Seven Space 提前放出 Galaxy Fit4 商品页面，页面公布了这款健身手环黑色款的渲染图、完整规格和售价。 "
+    },
+    {
+      "id": "48f9bd17f76d",
+      "title": "How SLAM and ANC are reshaping Audeze’s headphones, from gaming headsets to studio flagships",
+      "url": "https://www.soundguys.com/audeze-slam-anc-headphone-lineup-166442/",
+      "source": "SoundGuys",
+      "date": "2026-12-24",
+      "published": "2026-12-23T19:53:20.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$429",
+      "regions": [],
+      "summary": "One acoustic idea now runs from a $429 gaming headset to a $4,500 flagship."
+    },
+    {
+      "id": "fe7d39e83147",
+      "title": "Hit the gym harder with 43% off Skullcandy Crusher 540 Active",
+      "url": "https://www.soundguys.com/skullcandy-crusher-540-active-amazon-deal-167825/",
+      "source": "SoundGuys",
+      "date": "2026-12-24",
+      "published": "2026-12-23T19:37:52.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$119.99",
+      "regions": [],
+      "summary": "Power through your New Year workouts with these bass-heavy headphones for $119.99."
+    },
+    {
+      "id": "5acf281f9696",
+      "title": "Feel the bass for $90 less with Skullcandy Crusher 540 Active",
+      "url": "https://www.androidauthority.com/skullcandy-crusher-540-active-amazon-deal-3749850/",
+      "source": "Android Authority",
+      "date": "2026-12-24",
+      "published": "2026-12-23T19:35:22.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$90",
+      "regions": [],
+      "summary": "These sweat-resistant workout headphones with haptic bass are 43% off on Amazon."
+    },
+    {
+      "id": "7bb126c2c49f",
+      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
+      "source": "9to5Mac",
+      "date": "2026-12-24",
+      "published": "2026-12-23T18:58:42.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio. more…"
+    },
+    {
+      "id": "ca638cb7ff70",
+      "title": "Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more",
+      "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9/",
+      "source": "9to5Google",
+      "date": "2026-12-24",
+      "published": "2026-12-23T16:35:55.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "$132",
+      "regions": [],
+      "summary": "The Amazon Winter sale is now live and at the ready but shipping for Christmas is getting extremely tight now. However, Best Buy has now launched a Last-Minute flash sale with deals ‘ready in 1 hour’ "
+    },
+    {
+      "id": "7357eee6390b",
+      "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, ‘ready in 1 hour’ Doorbusters, and more",
+      "url": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
+      "source": "9to5Mac",
+      "date": "2026-12-24",
+      "published": "2026-12-23T16:16:09.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$150",
+      "regions": [],
+      "summary": "The Apple deals are still flying with AirPods Pro 3 at $100 off and ongoing all-time lows on AirPods Max 2 at $150 off , but Christmas delivery is getting very tight now. Fortunately, Best Buy has lau"
+    },
+    {
+      "id": "0ea7fda83ff7",
+      "title": "That AI wearable you don't like just got worse (again)",
+      "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+      "source": "Engadget",
+      "date": "2026-12-24",
+      "published": "2026-12-23T16:14:04.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$999",
+      "regions": [],
+      "summary": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!"
+    },
+    {
+      "id": "5a60c7fa03d4",
+      "title": "Garmin’s AMOLED Forerunner 265 running watch is 33% off",
+      "url": "https://www.androidauthority.com/garmin-forerunner-265-deal-3749789/",
+      "source": "Android Authority",
+      "date": "2026-12-24",
+      "published": "2026-12-23T16:04:31.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$150",
+      "regions": [],
+      "summary": "Save $150 on a GPS watch we praised for its accuracy and training tools."
+    },
+    {
+      "id": "0a9e0ce77d11",
+      "title": "Fitbit Air discount cuts the price to $89 with free second band included",
+      "url": "https://9to5google.com/2026/12/23/fitbit-air-discount-cuts-the-price-to-89-with-free-second-band-included/",
+      "source": "9to5Google",
+      "date": "2026-12-23",
+      "published": "2026-12-23T15:55:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$89",
+      "regions": [],
+      "summary": "Google offered up the first actual discount on the Fitbit Air earlier this month and, on top of that, you can also bundle in a free band depending on where you buy. more…"
+    },
+    {
+      "id": "b129654d07b2",
+      "title": "Save $75 on Oakley Meta Vanguard smart glasses for runs and rides",
+      "url": "https://www.androidauthority.com/oakley-meta-vanguard-deal-3749764/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T15:53:11.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$75",
+      "regions": [],
+      "summary": "These sporty AI glasses are down to $424 on Amazon, matching their Black Friday price."
+    },
+    {
+      "id": "8de46268ab8a",
+      "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
+      "url": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
+      "source": "9to5Google",
+      "date": "2026-12-23",
+      "published": "2026-12-23T15:51:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$249",
+      "regions": [],
+      "summary": "I’ve been using the Aivela Ring Pro for the last 5 weeks, and it’s given me plenty of reasons to keep wearing it daily. more…"
+    },
+    {
+      "id": "58a0b4319e3c",
+      "title": "SoundPEATS Cove Pro drop to $19.99 with LDAC and a 95-hour battery",
+      "url": "https://www.androidauthority.com/soundpeats-cove-pro-deal-3749766/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T15:23:20.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$19.99",
+      "regions": [],
+      "summary": "Save $20 on these foldable noise-canceling headphones, now at their lowest price yet."
+    },
+    {
+      "id": "d6d83c572808",
+      "title": "Half-price SoundPEATS Cove Pro ANC headphones hit an all-time low",
+      "url": "https://www.soundguys.com/soundpeats-cove-pro-deal-167813/",
+      "source": "SoundGuys",
+      "date": "2026-12-23",
+      "published": "2026-12-23T15:20:30.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$19.99",
+      "regions": [],
+      "summary": "These over-ear headphones with LDAC support are down to $19.99 on Amazon."
+    },
+    {
+      "id": "1b6b225604b7",
+      "title": "We said to wait for a Bose Sport Open Earbuds sale, and it’s here",
+      "url": "https://www.soundguys.com/bose-sport-open-earbuds-deal-167809/",
+      "source": "SoundGuys",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:56:43.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "These clip-on earbuds are 25% off and back at their all-time low on Amazon."
+    },
+    {
+      "id": "c59995c46f28",
+      "title": "Save $50 on Bose Sport Open Earbuds for your New Year workouts",
+      "url": "https://www.androidauthority.com/bose-sport-open-earbuds-deal-3749724/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:54:15.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$50",
+      "regions": [],
+      "summary": "These clip-on earbuds are down to $149 on Amazon, matching their all-time low."
+    },
+    {
+      "id": "b0f9ff47c4d0",
+      "title": "Get party-ready for New Year’s Eve with $100 off the JBL Xtreme 5",
+      "url": "https://www.soundguys.com/jbl-xtreme-5-deal-167808/",
+      "source": "SoundGuys",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:43:15.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$100",
+      "regions": [],
+      "summary": "Our favorite portable JBL party speaker is 25% off on Amazon."
+    },
+    {
+      "id": "8e7ab9f0438c",
+      "title": "JBL’s big, rugged Xtreme 5 speaker drops to $299.95",
+      "url": "https://www.androidauthority.com/jbl-xtreme-5-amazon-deal-3749723/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:41:03.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$299.95",
+      "regions": [],
+      "summary": "Get $100 off this IP68 party speaker with deep bass and up to 28 hours of playtime."
+    },
+    {
+      "id": "1a4754ddfef7",
+      "title": "Samsung’s rotating-bezel Galaxy Watch 8 Classic is 27% off",
+      "url": "https://www.androidauthority.com/galaxy-watch-8-classic-amazon-deal-3749722/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:38:29.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$133",
+      "regions": [],
+      "summary": "One of the best Wear OS watches we've tested is $133 off on Amazon."
+    },
+    {
+      "id": "e11ab130fdc8",
+      "title": "Sennheiser Momentum 4 headphones are 41% off on Amazon",
+      "url": "https://www.androidauthority.com/amazon-deal-sennheiser-momentum-4-3749721/",
+      "source": "Android Authority",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:33:56.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$122",
+      "regions": [],
+      "summary": "Save $122 on these long-lasting noise-canceling headphones, which run for up to 60 hours."
+    },
+    {
+      "id": "313c7283ff02",
+      "title": "Sennheiser’s 56-hour Momentum 4 headphones are $122 off",
+      "url": "https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807/",
+      "source": "SoundGuys",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:31:41.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$122",
+      "regions": [],
+      "summary": "Our Editor's Choice ANC headphones are down to $178 on Amazon."
+    },
+    {
+      "id": "52e902b33b11",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "date": "2026-12-23",
+      "published": "2026-12-23T14:03:21.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$999",
+      "regions": [],
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionsh"
+    },
+    {
+      "id": "f6e940bb1679",
+      "title": "Nothing teases upcoming launches, including a laptop and foldable",
+      "url": "https://www.gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php",
+      "source": "GSMArena",
+      "date": "2026-12-23",
+      "published": "2026-12-23T11:19:03.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "Nothing recently unveiled its Ear (note) earbuds and is tipped to launch a new smartphone before the end of the year. The company has now shared a new promotional video for the earbuds, which may have"
+    },
     {
       "id": "4936ebb97557",
       "title": "华为 WATCH 5 / ULTIMATE DESIGN 星钻绽放款开启 HarmonyOS 7 公测版升级尝鲜招募",
