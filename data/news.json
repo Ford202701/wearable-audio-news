@@ -1,7 +1,150 @@
 {
-  "updated": "2026-12-24T01:56:12.377Z",
-  "total": 61,
+  "updated": "2026-12-25T01:55:47.386Z",
+  "total": 70,
   "items": [
+    {
+      "id": "188118950a14",
+      "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
+      "url": "https://www.ithome.com/1/047/261.htm",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "published": "2026-12-25T00:16:10.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 25 日消息，Pebble 创始人 Eric Migicovsky 发文，宣布为旗下智能手表引入插件功能，同时还通过软件优化显著延长了手表的电池续航时间。 据 Eric Migicovsky 介绍，插件本质上是一种更便捷的信息展示方式，允许开发者将特定信息添加到智能手表表盘中。 目前，用户可以打开手机上的 Pebble 配套应用，进入“应用（Apps）”&gt;“插件（Plug"
+    },
+    {
+      "id": "83c78c925f4c",
+      "title": "智能戒指制造商 Oura 诉三星 Galaxy Ring 专利侵权案初步裁决二度延期至 2027 年 1 月",
+      "url": "https://www.ithome.com/1/047/258.htm",
+      "source": "IT之家",
+      "date": "2026-12-25",
+      "published": "2026-12-25T00:04:11.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [
+        "美国",
+        "全球"
+      ],
+      "summary": "IT之家 12 月 25 日消息，据外媒 SAMMobile 报道，智能戒指厂商 Oura 于 2025 年 11 月针对三星 Galaxy Ring 提起专利侵权诉讼，相关案件原定于 2026 年 12 月 22 日公布初步裁决，但最终未能如期发布。 美国国际贸易委员会（ITC）已将初步裁决时间推迟至 2027 年 1 月 11 日 。负责调查的行政法官表示，由于还需要处理其他案件，希望获得更多"
+    },
+    {
+      "id": "eb20da3462c5",
+      "title": "Samsung's smart ring patent fight with Oura just got pushed into next year",
+      "url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
+      "source": "GSMArena",
+      "date": "2026-12-25",
+      "published": "2026-12-24T20:31:02.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22. It did not arrive. The US International Trad"
+    },
+    {
+      "id": "c51817e938b5",
+      "title": "Pebble adds support for watch face plugins; new calling and texting features are next",
+      "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+      "source": "Android Authority",
+      "date": "2026-12-25",
+      "published": "2026-12-24T19:54:09.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "The revived smartwatch lineup is getting more capable."
+    },
+    {
+      "id": "b75eb2bb78cb",
+      "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+      "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+      "source": "9to5Mac",
+      "date": "2026-12-25",
+      "published": "2026-12-24T18:08:37.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$309",
+      "regions": [],
+      "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals througho"
+    },
+    {
+      "id": "bc9179f798e4",
+      "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+      "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
+      "source": "9to5Google",
+      "date": "2026-12-25",
+      "published": "2026-12-24T17:40:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…"
+    },
+    {
+      "id": "c743fc973555",
+      "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
+      "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
+      "source": "9to5Mac",
+      "date": "2026-12-24",
+      "published": "2026-12-24T13:22:14.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concer"
+    },
+    {
+      "id": "7b6a27274353",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "source": "Engadget",
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:44:45.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\""
+    },
+    {
+      "id": "ee648ce0942b",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "date": "2026-12-24",
+      "published": "2026-12-24T12:34:55.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and tha"
+    },
     {
       "id": "cccb6d3a809b",
       "title": "三星 Galaxy Fit4 健身手环偷跑：1.7 英寸屏幕、237mAh 电池",
