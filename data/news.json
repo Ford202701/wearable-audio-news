@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-25T01:55:47.386Z",
-  "total": 70,
+  "updated": "2026-12-26T01:52:02.812Z",
+  "total": 72,
   "items": [
+    {
+      "id": "316e01e63106",
+      "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+      "url": "https://www.ithome.com/1/047/784.htm",
+      "source": "IT之家",
+      "date": "2026-12-26",
+      "published": "2026-12-26T00:27:10.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "399元",
+      "regions": [],
+      "summary": "IT之家 12 月 26 日消息，VGN 旗下周听 Turbo 头戴式耳机现已在京东发售，该机采用 53mm 动圈单元，配备 2000mAh 电池， 定价为 399 元 。 京东 VGN 周听 Turbo 头戴式耳机 399 元 直达链接 该耳机提供黑金、粉色、白色三种配色可选，机身表面采用激光点阵纹工艺，整体重量约为 320g。耳机配备激光点阵纹 U 型减震头梁与加刻度减重支臂，耳罩部分选用高弹"
+    },
+    {
+      "id": "a7abaad67b1b",
+      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
+      "url": "https://www.ithome.com/1/047/765.htm",
+      "source": "IT之家",
+      "date": "2026-12-26",
+      "published": "2026-12-25T22:46:04.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 26 日消息，消息源 Mohammed Khatri 于 12 月 24 日在 X 平台发布推文，分享了一组渲染图， 从多个角度展示了三星 Galaxy Fit4 健身手环。 此前曝光的图片已显示，Galaxy Fit 4 将提供黑色、绿色和白色三种配色，但画面仅限于正面，此次新图补充了更多视角。 规格方面，IT之家此前报道，阿塞拜疆零售商已上线该产品页面，Galaxy Fit"
+    },
     {
       "id": "188118950a14",
       "title": "Pebble 智能手表迎来重大更新：新增插件功能、定时深色模式、续航暴涨...",
