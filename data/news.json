@@ -1,7 +1,69 @@
 {
-  "updated": "2026-12-26T01:52:02.812Z",
-  "total": 72,
+  "updated": "2026-12-27T01:51:17.428Z",
+  "total": 76,
   "items": [
+    {
+      "id": "957fdc1dfe98",
+      "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
+      "url": "https://www.ithome.com/1/047/997.htm",
+      "source": "IT之家",
+      "date": "2026-12-27",
+      "published": "2026-12-26T23:05:39.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "349元",
+      "regions": [],
+      "summary": "IT之家 12 月 27 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东发售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。 京东 荣耀 Life FlyClip 3 耳机 349 元 直达链接 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑"
+    },
+    {
+      "id": "c6f6e229ece7",
+      "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+      "source": "9to5Google",
+      "date": "2026-12-27",
+      "published": "2026-12-26T22:52:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…"
+    },
+    {
+      "id": "b66efa0084b1",
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "source": "9to5Mac",
+      "date": "2026-12-27",
+      "published": "2026-12-26T21:45:50.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer"
+    },
+    {
+      "id": "79c1ac9ad4ed",
+      "title": "How Fitbits Have Changed From 2009 Vs 2026",
+      "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
+      "source": "Engadget",
+      "date": "2026-12-27",
+      "published": "2026-12-26T21:00:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals."
+    },
     {
       "id": "316e01e63106",
       "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
