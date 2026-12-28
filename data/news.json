@@ -1,7 +1,84 @@
 {
-  "updated": "2026-12-27T01:51:17.428Z",
-  "total": 76,
+  "updated": "2026-12-28T02:00:40.848Z",
+  "total": 81,
   "items": [
+    {
+      "id": "673c8d5ec9bf",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+      "source": "Engadget",
+      "date": "2026-12-28",
+      "published": "2026-12-28T00:00:00.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close."
+    },
+    {
+      "id": "0de9d696b301",
+      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+      "source": "9to5Mac",
+      "date": "2026-12-27",
+      "published": "2026-12-27T15:30:32.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [
+        "日本"
+      ],
+      "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…"
+    },
+    {
+      "id": "6bb11466a1f8",
+      "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
+      "url": "https://www.ithome.com/1/048/261.htm",
+      "source": "IT之家",
+      "date": "2026-12-27",
+      "published": "2026-12-27T15:01:45.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。 王腾表示，目前市面上一些热销枕头普遍偏软， 有护颈需求的消费者可以等一等今日宜休的新品 。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。 IT之家注意到，今日宜休此前推出 ISHO Ring 智能戒指，标准版售价 179"
+    },
+    {
+      "id": "8a3884c5f881",
+      "title": "绿联 Studio Max8 头戴蓝牙耳机开售：-48dB 峰值降噪深度，599 元",
+      "url": "https://www.ithome.com/1/048/238.htm",
+      "source": "IT之家",
+      "date": "2026-12-27",
+      "published": "2026-12-27T12:31:37.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "599元",
+      "regions": [],
+      "summary": "IT之家 12 月 27 日消息，绿联 Studio Max8 头戴蓝牙耳机现已开售， 售价 599 元 。 这款耳机重 258g，配备一体式工学头梁、可伸缩支臂及低敏亲肤蛋白皮耳罩，久戴不易压头或夹发；降噪关闭状态下最长可达 120 小时，降噪开启时为 58 小时；支持快充，充电 10 分钟可听歌 20 小时。 这款耳机采用四重全方位降噪架构， 峰值降噪深度达 -48dB ，配备十麦协同降噪矩阵"
+    },
+    {
+      "id": "1a921f3e9ff2",
+      "title": "Huawei Watch 6 46mm review",
+      "url": "https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php",
+      "source": "GSMArena",
+      "date": "2026-12-27",
+      "published": "2026-12-27T02:07:02.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Huawei's smartwatch collection is a bit crazy. No other brand has this diversity - Watch Ultimate, GT line, Fit, and also this - the numbered series. And yet, every series has an identity, and the Hua"
+    },
     {
       "id": "957fdc1dfe98",
       "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机发售：43 小时续航、主打“空气感佩戴”，349 元",
