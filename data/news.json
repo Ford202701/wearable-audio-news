@@ -1,7 +1,217 @@
 {
-  "updated": "2026-12-28T02:00:40.848Z",
-  "total": 81,
+  "updated": "2026-12-29T03:04:05.107Z",
+  "total": 95,
   "items": [
+    {
+      "id": "31fa17d299e9",
+      "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
+      "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+      "source": "GSMArena",
+      "date": "2026-12-29",
+      "published": "2026-12-29T02:21:02.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung is preparing two new audio products, the Galaxy Studio over-ear headphones and the Galaxy Buds Active ear-hook earbuds, and today both have leaked in clear images. They have already received B"
+    },
+    {
+      "id": "0fa6f4b4e33f",
+      "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+      "url": "https://www.ithome.com/1/048/831.htm",
+      "source": "IT之家",
+      "date": "2026-12-29",
+      "published": "2026-12-29T00:17:02.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹耳机“匠心系列”。何刚直言，自己看到的实物“确实很精致，越看越喜欢”。 何刚透露，华为此次尝试把细木镶嵌的手艺放进一只小小的充电盒里，还有一个很特别的名字 —— 玲珑宝匣。 5 种木材，裁成 130 多枚木嵌片，10 层精密嵌套 ，一点点嵌合、敲平。盒盖上"
+    },
+    {
+      "id": "2c37a70690a4",
+      "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
+      "url": "https://www.ithome.com/1/048/830.htm",
+      "source": "IT之家",
+      "date": "2026-12-29",
+      "published": "2026-12-29T00:09:21.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 29 日消息，据科技媒体 Macrumors 昨天报道，苹果 AirPods Pro 3 耳机的固件存在一个 Bug，可能导致 iPhone 大量存储空间被占用。 据报道，当 AirPods Pro 3 连接到 iPhone 时，手机会检查耳机是否有可用固件更新。这时苹果的固件检查机制会告知手机有新固件可用，于是 iPhone 开始下载。但解压后系统才发现其中的固件（IT之家注"
+    },
+    {
+      "id": "b56e6be5967f",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "source": "Engadget",
+      "date": "2026-12-29",
+      "published": "2026-12-28T23:30:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Keep your screen dim when you toss and turn."
+    },
+    {
+      "id": "8c4636dc8cfc",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "source": "Engadget",
+      "date": "2026-12-29",
+      "published": "2026-12-28T21:00:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps."
+    },
+    {
+      "id": "6ab64779099d",
+      "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
+      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
+      "source": "9to5Google",
+      "date": "2026-12-29",
+      "published": "2026-12-28T18:24:02.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung’s Galaxy Studio headphones have surfaced in newly leaked images with a design that looks rather familiar. more…"
+    },
+    {
+      "id": "9f64723cf040",
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+      "source": "9to5Google",
+      "date": "2026-12-29",
+      "published": "2026-12-28T17:25:53.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung is getting things together for a big Galaxy S27 launch next year, which means accessories like these leaked Galaxy Buds Active earbuds will need to be ready at their side. These opt for a more"
+    },
+    {
+      "id": "ffca1c17f501",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-29",
+      "published": "2026-12-28T17:16:06.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once "
+    },
+    {
+      "id": "932cdd785760",
+      "title": "Samsung Galaxy Buds Active may arrive without wireless charging support",
+      "url": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/",
+      "source": "Android Authority",
+      "date": "2026-12-29",
+      "published": "2026-12-28T16:55:42.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung's next wireless earbuds may end up skipping this Buds 4 feature."
+    },
+    {
+      "id": "406837a0669f",
+      "title": "Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250",
+      "url": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/",
+      "source": "9to5Google",
+      "date": "2026-12-28",
+      "published": "2026-12-28T15:40:00.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "$250",
+      "regions": [],
+      "summary": "Nothing has officially announced its new budget-focused Phone (4c), which costs around $250 and has a mere 4GB of RAM. more…"
+    },
+    {
+      "id": "d2b67a7e605e",
+      "title": "My favorite tips and tricks for new AirPods users",
+      "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
+      "source": "9to5Mac",
+      "date": "2026-12-28",
+      "published": "2026-12-28T15:08:03.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the"
+    },
+    {
+      "id": "14802772df8d",
+      "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
+      "url": "https://www.ithome.com/1/048/785.htm",
+      "source": "IT之家",
+      "date": "2026-12-28",
+      "published": "2026-12-28T14:36:46.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 28 日消息，据 SamMobile 今日报道，三星首款头戴式无线耳机 Galaxy Studio 外观图流出，型号为 SM-U700， 提供米色与黑色两款配色 ；媒体预计其将于 2027 年初 Galaxy Unpacked 与 Galaxy S27 系列一同亮相。 据悉，新机采用大尺寸耳罩设计，头梁带有镀铬饰条与柔软缓冲材质，耳罩看起来可旋转，便于收纳携带；耳罩外侧可见音量"
+    },
+    {
+      "id": "c1153e1d5f2c",
+      "title": "Fitbit Air may already be tracking your sleep breathing quality ahead of its official rollout",
+      "url": "https://www.androidauthority.com/fitbit-air-sleep-breathing-quality-data-3750240/",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "published": "2026-12-28T13:42:22.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "The missing sleep tracking feature may be closer to launch."
+    },
+    {
+      "id": "5612db8b5a77",
+      "title": "Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio",
+      "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
+      "source": "Android Authority",
+      "date": "2026-12-28",
+      "published": "2026-12-28T12:56:01.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung could launch these audio products alongside the Galaxy S27 series in early 2027."
+    },
     {
       "id": "673c8d5ec9bf",
       "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
