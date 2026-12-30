@@ -1,7 +1,225 @@
 {
-  "updated": "2026-12-29T03:04:05.107Z",
-  "total": 95,
+  "updated": "2026-12-30T01:55:25.764Z",
+  "total": 109,
   "items": [
+    {
+      "id": "7dcf75dead54",
+      "title": "Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US",
+      "url": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+      "source": "GSMArena",
+      "date": "2026-12-30",
+      "published": "2026-12-30T01:31:02.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "Back in the summer, Samsung's Hearing Aid feature for the Galaxy Buds got cleared by the FDA in the US. Today the company has announced that the feature, along with the hearing test that tunes it and "
+    },
+    {
+      "id": "995101a4a71e",
+      "title": "5 分钟即可完成检测，三星 Galaxy Buds3 Pro/4 Pro 助听器功能在美上线",
+      "url": "https://www.ithome.com/1/049/457.htm",
+      "source": "IT之家",
+      "date": "2026-12-30",
+      "published": "2026-12-30T00:25:36.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "IT之家 12 月 30 日消息，当地时间 29 日，三星面向美国 Galaxy Buds3 Pro 和 Galaxy Buds4 Pro 用户推送了多项听力辅助功能，带来 助听器、听力测试以及嘈杂环境下的听力保护 等新特性。 今年早些时候，该功能获得了美国食品药品监督管理局（FDA）批准。 耳机可根据用户的听力测试结果，针对个人听力状况放大声音。如果助听效果不够理想，用户还可以手动调节。据IT之"
+    },
+    {
+      "id": "b39e4ac5f8a6",
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "source": "9to5Mac",
+      "date": "2026-12-30",
+      "published": "2026-12-29T23:11:35.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…"
+    },
+    {
+      "id": "1d05cf6d7b93",
+      "title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors",
+      "url": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
+      "source": "GSMArena",
+      "date": "2026-12-30",
+      "published": "2026-12-29T22:03:02.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Legendary leaker Evan Blass has shared official-looking images of the Samsung Galaxy Fit4, showing the fitness band from every angle in black, silver with a white strap, and green. We first saw the Fi"
+    },
+    {
+      "id": "fd727fc2be6f",
+      "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
+      "url": "https://www.androidauthority.com/airpods-update-bug-3750787/",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "published": "2026-12-29T22:01:03.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "A bad update version number is causing storage to fill up with unnecessary downloads."
+    },
+    {
+      "id": "1e25a192344e",
+      "title": "I’ve tested sleep earbuds for years, and these are the best headphones for sleeping in 2026",
+      "url": "https://www.soundguys.com/best-headphones-for-sleeping-2-164435/",
+      "source": "SoundGuys",
+      "date": "2026-12-30",
+      "published": "2026-12-29T21:44:31.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Snoring partner, thin walls, or a brain that won't switch off? Start here."
+    },
+    {
+      "id": "b3149e4028c5",
+      "title": "watchOS 27 has three new updates for Apple Watch faces",
+      "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+      "source": "9to5Mac",
+      "date": "2026-12-30",
+      "published": "2026-12-29T20:11:12.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…"
+    },
+    {
+      "id": "d0d50512454e",
+      "title": "Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids",
+      "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+      "source": "Android Authority",
+      "date": "2026-12-30",
+      "published": "2026-12-29T19:49:09.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Samsung’s new Hearing Care app brings hearing aid support to Galaxy Buds Pro models."
+    },
+    {
+      "id": "de9a5778989f",
+      "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+      "source": "Engadget",
+      "date": "2026-12-30",
+      "published": "2026-12-29T17:28:22.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "The company announced FDA approval for the software earlier this year."
+    },
+    {
+      "id": "e615f330c1d5",
+      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "source": "9to5Google",
+      "date": "2026-12-30",
+      "published": "2026-12-29T17:10:00.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [
+        "美国"
+      ],
+      "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in t"
+    },
+    {
+      "id": "08c38ce0c0d9",
+      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+      "source": "9to5Google",
+      "date": "2026-12-30",
+      "published": "2026-12-29T17:00:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "The Pixel Watch 5 is a stunning product that, somewhat confusingly, I haven’t quite loved enough to keep wearing…but not for the reasons you would expect. more…"
+    },
+    {
+      "id": "cb5d9d4e7577",
+      "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+      "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
+      "source": "9to5Google",
+      "date": "2026-12-30",
+      "published": "2026-12-29T16:55:00.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…"
+    },
+    {
+      "id": "82d1f36800bd",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge",
+      "date": "2026-12-30",
+      "published": "2026-12-29T16:30:00.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "$80",
+      "regions": [],
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you ca"
+    },
+    {
+      "id": "a2eb2fe5a076",
+      "title": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon",
+      "url": "https://www.gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php",
+      "source": "GSMArena",
+      "date": "2026-12-29",
+      "published": "2026-12-29T12:02:02.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "When Samsung unveiled the Galaxy Watch Ultra2, it announced a partnership with scuba gear maker Mares whose smartwatch app promised exclusive features. These were “coming soon” and they still are – Sa"
+    },
     {
       "id": "31fa17d299e9",
       "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
