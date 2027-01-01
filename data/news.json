@@ -1,7 +1,99 @@
 {
-  "updated": "2026-12-31T01:54:00.480Z",
-  "total": 115,
+  "updated": "2027-01-01T01:58:53.453Z",
+  "total": 121,
   "items": [
+    {
+      "id": "00e132851ddd",
+      "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+      "url": "https://www.ithome.com/1/050/691.htm",
+      "source": "IT之家",
+      "date": "2027-01-01",
+      "published": "2027-01-01T01:10:52.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "1349元",
+      "regions": [],
+      "summary": "IT之家 1 月 1 日消息，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”官宣今日（1 月 1 日）10:08 正式开售， 定价 1499 元 。 购机可享至高 378 元赠礼优惠，其中包括限时 50 元立减优惠。京东可叠加焕新补贴 100 元， 到手价 1349 元 。 综合IT之家此前报道， 华为 FreeClip 2 典藏版耳夹耳机 于 6 月 1 日在华为 nova 16 "
+    },
+    {
+      "id": "fe778a263dd1",
+      "title": "三星 3 款新品渲染图曝光：首款耳挂式耳机、十余年来首款头戴耳机与高尔夫版手表亮相",
+      "url": "https://www.ithome.com/1/050/672.htm",
+      "source": "IT之家",
+      "date": "2027-01-01",
+      "published": "2026-12-31T22:53:12.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 1 月 1 日消息，科技媒体 SamMobile 昨日（2026 年 12 月 31 日）发布博文，分享了一组新的渲染图片， 展示了 Galaxy Buds Active、Galaxy Studio 头戴式耳机，以及 Galaxy Watch Ultra 2 高尔夫版。 Galaxy Buds Active：首款耳挂式耳机 Galaxy Buds Active 内部代号为 T1，是三星首"
+    },
+    {
+      "id": "ec2398aaafed",
+      "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
+      "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
+      "source": "GSMArena",
+      "date": "2027-01-01",
+      "published": "2026-12-31T16:01:02.000Z",
+      "categories": [
+        "wearable",
+        "audio"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "Earlier this week, Samsung's Galaxy Buds Active earbuds and Galaxy Studio over-ear headphones leaked in clear images. Today, 360-degree renders of both have surfaced, showing each in Beige and Black, "
+    },
+    {
+      "id": "7f9105da8b0d",
+      "title": "加强智能穿戴设备进网管理，工信部作出 7 项部署",
+      "url": "https://www.ithome.com/1/050/653.htm",
+      "source": "IT之家",
+      "date": "2026-12-31",
+      "published": "2026-12-31T13:21:18.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 12 月 31 日消息，工信微报微信公众号今日发文称，为深入贯彻党的二十大和二十届历次全会精神，落实党中央、国务院决策部署，统筹发展和安全，保障电信安全与互联互通，切实维护用户合法权益，促进智能穿戴产业健康有序发展，工业和信息化部近日印发《关于加强智能穿戴设备进网管理工作的通知》（以下简称《通知》）。 《通知》坚持促进发展和规范管理相统筹，作出七个方面具体工作部署。 一是明确设备进网要求"
+    },
+    {
+      "id": "7b34be1a7b4a",
+      "title": "荷兰拒绝 AI 眼镜",
+      "url": "https://www.ifanr.com/1706014",
+      "source": "爱范儿",
+      "date": "2026-12-31",
+      "published": "2026-12-31T11:10:08.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+    },
+    {
+      "id": "0984dcec31f7",
+      "title": "Huawei Watch D3 review",
+      "url": "https://www.gsmarena.com/huawei_watch_d3_review-news-75790.php",
+      "source": "GSMArena",
+      "date": "2026-12-31",
+      "published": "2026-12-31T04:02:02.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "",
+      "regions": [],
+      "summary": "With the Huawei Watch D3, Huawei continues to carve out a unique niche in the wearable market by pairing everyday smartwatch styling with a miniaturized, cuff-based blood pressure monitor. [#InlinePri"
+    },
     {
       "id": "9f2ed62beaf9",
       "title": "649 元：努比亚智能手表 WATCH GT Pro 今日开售，30 天长续航",
