@@ -1,7 +1,70 @@
 {
-  "updated": "2027-01-01T01:58:53.453Z",
-  "total": 121,
+  "updated": "2027-01-02T01:51:46.791Z",
+  "total": 125,
   "items": [
+    {
+      "id": "2b227cde9d10",
+      "title": "Samsung Galaxy Buds On could get two new colors",
+      "url": "https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php",
+      "source": "GSMArena",
+      "date": "2027-01-02",
+      "published": "2027-01-01T20:01:03.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [
+        "美国",
+        "韩国"
+      ],
+      "summary": "Samsung's first clip-on earbuds, the Samsung Galaxy Buds On, launched in South Korea and the US last year in black only. That could change soon, as evidence of two additional colors has surfaced ahead"
+    },
+    {
+      "id": "a21ca9f5e0c9",
+      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+      "source": "9to5Mac",
+      "date": "2027-01-02",
+      "published": "2027-01-01T17:38:59.000Z",
+      "categories": [
+        "wearable"
+      ],
+      "is_launch": false,
+      "price": "$199",
+      "regions": [],
+      "summary": "Apple Watch ( from $199, reg. $249 ) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027. Whether you’re setting up your first Apple Watch or giving one you "
+    },
+    {
+      "id": "55cb0ff9e16b",
+      "title": "259 元：原道首款耳夹式耳机 OriG Clip 1 月 6 日 20:00 开售",
+      "url": "https://www.ithome.com/1/050/806.htm",
+      "source": "IT之家",
+      "date": "2027-01-01",
+      "published": "2027-01-01T10:56:25.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "259元",
+      "regions": [],
+      "summary": "IT之家 1 月 1 日消息，原道 (NICEHCK) 昨日确认，其首款耳夹式耳机 OriG Clip 即将以 259 元的日常价于 1 月 6 日 20:00 开始销售。 OriG Clip 可选月光白 / 暗夜黑 / 星云紫 3 种配色。其 采用 11mm 双磁钛球顶动圈单元 ，搭载灵犀定向聚音系统，支持 360° 全景环绕空间音频， 配备四麦克风 AI 通话降噪 。 这款耳机物理上采用广域五"
+    },
+    {
+      "id": "50c235c17284",
+      "title": "笔记本续航还多 30 分钟：英特尔智能防啸叫专利曝光，遏制电流滋滋声",
+      "url": "https://www.ithome.com/1/050/798.htm",
+      "source": "IT之家",
+      "date": "2027-01-01",
+      "published": "2027-01-01T09:50:52.000Z",
+      "categories": [
+        "audio"
+      ],
+      "is_launch": true,
+      "price": "",
+      "regions": [],
+      "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 今天（1 月 1 日）发布博文，报道称英特尔公司获批新专利，针对笔记本电脑的线圈啸叫带来新思路， 不仅动态调压降噪且可多出最长 30 分钟续航。 根据专利描述，笔记本电源轨上的电压快速波动，会让微型陶瓷电容和电路板本身在人耳可听的频率范围内发生物理振动， 由此产生“电流滋滋声”的啸叫声。 主流笔记本厂商会通过固定的 BIOS 调节来掩盖这种"
+    },
     {
       "id": "00e132851ddd",
       "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
